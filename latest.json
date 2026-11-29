@@ -1,87 +1,87 @@
 {
-  "version": "0.9.61",
-  "notes": "RavenVault Desktop 0.9.61 — 쪽지 전해 주기는 조용히: 레이븐볼트를 깔면 친구 쪽지 전해 주기가 알림 창 없이 저절로 켜집니다. 설정 일반 화면에서 빠지고, 끄고 싶은 분만 설정 › 고급에서 찾을 수 있습니다. 자동 업데이트 대상은 맥(Apple Silicon·Intel), 윈도우(설치 파일 .exe), 리눅스·라즈베리파이(AppImage)입니다. MSI·deb 로 설치했다면 새 설치 파일을 직접 받아 설치합니다.",
-  "pub_date": "2026-11-29T04:27:21.563Z",
+  "version": "0.9.62",
+  "notes": "RavenVault Desktop 0.9.62 — 레이븐볼트 공식 방: 채팅 목록 맨 위에 「레이븐볼트 공식 방 · 공식」이 늘 고정됩니다(들어간 적 없어도). 미리보기에는 공식 열쇠가 쓴 글만 보입니다. 「공식」 표시는 번호·열쇠로만: 공식 방과 공식 열쇠 글에 초록 「공식」이 붙습니다. 이름은 누구나 그대로 쓰고, 「레이븐볼트·PLAY X」가 든 다른 분 이름·방 이름 옆에만 작게 「공식 아님」이 붙습니다. 「운영자·관리자」 같은 이름은 공식 방 안·처음 온 쪽지·돈/복구 단어/링크 글에서만 알려 드립니다. 처음 온 쪽지 한 줄: 모르는 분이 보낸 첫 1:1 쪽지 위에 「운영자는 먼저 쪽지를 보내지 않고, 복구 단어를 절대 묻지 않아요」가 보입니다. 초대 링크 확인: 텔레그램·카카오 오픈채팅·디스코드·왓츠앱 초대 링크는 공식 두 곳(t.me/ravenvault_playx · open.kakao.com/o/gGDPUWwf)이 아니면 열기 전에 한 번 확인합니다. 대화 시각 정리: 같은 사람이 같은 분에 쓴 글은 시각을 한 번만 적고, 날짜가 바뀌면 가운데에 날짜가 나옵니다. 말풍선에 마우스를 올리거나 오른쪽 누르기 메뉴 맨 위에서 정확한 날짜·시각을 볼 수 있습니다. 대화 목록은 오늘·어제·날짜로 보입니다. 보낸 글 ✓: 내 글 시각 옆에 ✓ 가 붙습니다(보내는 중·못 보냈으면 다시 보내기). 읽음 표시는 없습니다. 자동 업데이트 대상은 맥(Apple Silicon·Intel), 윈도우(설치 파일 .exe), 리눅스·라즈베리파이(AppImage)입니다. MSI·deb 로 설치했다면 새 설치 파일을 직접 받아 설치합니다.",
+  "pub_date": "2026-11-29T16:42:04.895Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2d0dnpIeHBCMW10L2ZUL1VWTWs5aVVVR2NVNXRVNWU3WHpQSGtYYzFkREhmMUR3K0luQXBVMW1kUTl1dWdyU25xT0ZFSVZETk8vcFN3MXlQT1MyUzBzQUZ2M3FtTXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI2NDA3CWZpbGU6UmF2ZW5WYXVsdCBEZXNrdG9wXzAuOS42MV94NjQtc2V0dXAuZXhlCnZsT2I2UzF0NFZyRDhEMUN4TTFpVEJVR0hQRzNQMjVicy82b1EyVmJQMnoxMW0xUmRONE5vZlVyK1lxUDZRbGN5Qi8yNGVoeGFxa1hkSk5SWnB3dUJ3PT0K",
-      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.61/RavenVault-Desktop-0.9.61-windows.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2d0dnpIeHBCMWhYdVVZV2pwOVVBVUFFcGZmYVRpV1BNbGhuazVWZHN6UmwyYzNlSUxybGVYYU1oZVdYeFRuSm1qZXZ1WlhlMEYyMkZJWi9FeEhMamFndDlMamowbEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcwNDg1CWZpbGU6UmF2ZW5WYXVsdCBEZXNrdG9wXzAuOS42Ml94NjQtc2V0dXAuZXhlCjN1SjBrTnk3eVZOUlJodjFrOHZPQk13Z2hRNzY0Q3U1SmQ0YTU5YlRnN0k0YUg5YXhRbStvWllaTmlKUkJTdHdyazJ6cXk4eDd4R2NSSDU3MkprZUF3PT0K",
+      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.62/RavenVault-Desktop-0.9.62-windows.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2d0dnpIeHBCMXM0VUUzcXR6QmU1cUc2QjVIbmMxV1lJNUZsOTlQZ0FwRFpFZlRPdzJyclpsZTFaUStHMDZqdjI5NGUrQkxTcWhINkNrMCt4cUJkLzhvaXphY2xFRFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI1ODgxCWZpbGU6UmF2ZW5WYXVsdCBEZXNrdG9wLmFwcC50YXIuZ3oKM0c4RTBiSzBhWXpaOUhsZEk4S3JuRnhXVi82TmE4WGN4aHNzRWd3ZkM3VE1sOHdRbDlBZTlkU3ZKTVV1QnFWVngzSUFGYWRjeG1JaXJ5T2dMOVYvQUE9PQo=",
-      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.61/RavenVault-Desktop-0.9.61-mac-apple-silicon.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2d0dnpIeHBCMXZ2VGFtNlVKRUFVckx5TU9wdnVkbUdhcm1GaXJZVnVWT1QrdkFBazNWU3ZNYjZrWHVudUpLNTdhYm9mY09sQmc2RGdZOFNhcjJITVAyaW5lYnlxZEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcwMjkzCWZpbGU6UmF2ZW5WYXVsdCBEZXNrdG9wLmFwcC50YXIuZ3oKS0l1WUdRSUczUjlWWTE1ZFprNXhrYXFBT1NQVUtrUS93Yyt3emNMUHFOUTVCWWpUVzU1U2V2cDh4ZE9RMU1Sb1Z5bW91ZXJrZ2lneGQwMlM4MlF0QVE9PQo=",
+      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.62/RavenVault-Desktop-0.9.62-mac-apple-silicon.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2d0dnpIeHBCMWgxb25ZR3ptZGRLM0Zyd1Z0VnZQUWFHZ2lycXg5WmpFWkhNNGdxWFlJTzJKQU9PNWtOcUNkVm8wK2dQQ2pIUHlXWE03SFA2a3N4SWJla1RMcGFZM0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI1NjcxCWZpbGU6UmF2ZW5WYXVsdCBEZXNrdG9wLmFwcC50YXIuZ3oKNjlqMTgyNkM1Q0FNQmVpOXY0VWNORllDSHY3M0loMHYvVG1kTHJsaFJ4d1BWdC9ibDIvRmo1OVZqVzVnWGNsZVpUL2NpL3l5ZFNkVkdJZVJVemFCRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.61/RavenVault-Desktop-0.9.61-mac-intel.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2d0dnpIeHBCMXVIU05wdW9jT1lOZ2NiMFI3eXBKSmlaNTl0NWdZWGY3bUpXd0RhblE3Tk03U3B1SFJXL3NmRXdLVnFYNEdMUG12bmJEMUFpYzlGNytDd054bHM0NlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcwMzMxCWZpbGU6UmF2ZW5WYXVsdCBEZXNrdG9wLmFwcC50YXIuZ3oKYU1RSTV3c3hlVkhzamxjRHZlcG9RYU5CRWxoVHZIWVVUOHMxVU9xR25BUHRsc3Vrb0pMQStqeDRIbXNNN0ViTlM5SFRrNC9rNnZVM0xJdGc3WXhnQ1E9PQo=",
+      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.62/RavenVault-Desktop-0.9.62-mac-intel.tar.gz"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2d0dnpIeHBCMXR4cjFpMU9uM09XaVF4b0tpZ1Z6NHNsWTIyOE9aRTVaZjk5cnFXQUQyeVgwZ0EveFFNRUg2NEdleC9QWmlwNFcvN21XNi9icGpvWVdVVHVHQ2hiTndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI1ODY4CWZpbGU6UmF2ZW5WYXVsdCBEZXNrdG9wXzAuOS42MV9hbWQ2NC5BcHBJbWFnZQpBekdpdHZBTXRvZmpFMVpsQ0oyTnE0UCsrOUwvM3BDeVgwMWZPSVljRlpqcDRVOVJyQ0VwK3UvYWZ0YXRGWUxyVkQxcS9td1VSTjIrbHI3a0tKY0pEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.61/RavenVault-Desktop-0.9.61-linux.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2d0dnpIeHBCMXZ5WWZqVmM2M3M0YnBETUtkWElmSk1RVFRGNTZOMnl1bE10WEtEZVpycWQ4STNDVXhMbC9Hd2srS2RidzIrYkNjZDZzVVkzL3hSN2tORGM2SVNlbWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY5OTA0CWZpbGU6UmF2ZW5WYXVsdCBEZXNrdG9wXzAuOS42Ml9hbWQ2NC5BcHBJbWFnZQpNYUxSMmxTTmpSd0UzMHNwSUxFK0ZES0tSZzk5ZTduRnprZkZIdU1uYjQ2T3BiTzFscmlMK3AzblBJMmZOUE9wb3N4T0RkK3V4QkowMFVnajR1bTREZz09Cg==",
+      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.62/RavenVault-Desktop-0.9.62-linux.AppImage"
     },
     "linux-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2d0dnpIeHBCMW1URXM3aE9hWFFyend1RFZVMmNoNVlJSk10K1NpS2xtbkhpRHhaWlJ6SnZaenBCOGdzUFkxUEorNWZGQ0FDUGlITXU2RlhkM3Y3TXNWUlJERzNMNndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI1OTE5CWZpbGU6UmF2ZW5WYXVsdCBEZXNrdG9wXzAuOS42MV9hYXJjaDY0LkFwcEltYWdlClphYnQyVkQ3Yld0N1pUcC9NUXVaMUpqUE0rOGpoQ2NwR0VwUXBRc1RqbGZUbWxvbEljM1ZHRVAwYUg2aWVwV29mUXpUNWNXdGRjQVdpRXI5NVo5K0RRPT0K",
-      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.61/RavenVault-Desktop-0.9.61-linux-arm64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS2d0dnpIeHBCMXV6Y1pBalJ1SEJ4blErVGhza1ZrRUtsQzRuVTUrdFNCVjI4OVppSnpwbTloOUZsY2I1OHlWeFpiSUNxbEF6bm5zZmhWZGpLQTRERGE3OVp2S0lmc0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcwMDgwCWZpbGU6UmF2ZW5WYXVsdCBEZXNrdG9wXzAuOS42Ml9hYXJjaDY0LkFwcEltYWdlCklyK0VFVTBqa213Z2hHWXY1enIzNW8vOGlEQWdTakF1RTcraVY5MEg2UVZzc3BWbDNib2Y1cmpLM1dZbkFkbmJxQURrZ1VxTk9Qc0kzZ2RteXNRVERnPT0K",
+      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.62/RavenVault-Desktop-0.9.62-linux-arm64.AppImage"
     }
   },
   "installers": [
     {
       "platform": "windows.exe",
-      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.61/RavenVault-Desktop-0.9.61-windows.exe",
-      "bytes": 72076714,
-      "sha256": "86625a31b9d176ebc0f06a83991bb9ff8bff99632443288f35dfba2541847504"
+      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.62/RavenVault-Desktop-0.9.62-windows.exe",
+      "bytes": 72121122,
+      "sha256": "661ad39dfb828bea4e5dedc91abc6488eb8c4c8bdbc01ea7485c975b8edee889"
     },
     {
       "platform": "windows.msi",
-      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.61/RavenVault-Desktop-0.9.61-windows.msi",
-      "bytes": 85929984,
-      "sha256": "0cb7e2f95c8e9fc9c4945e307193dabcf1defcb6d8b4195e80f10d7f2413d3d7"
+      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.62/RavenVault-Desktop-0.9.62-windows.msi",
+      "bytes": 85934080,
+      "sha256": "c17a70fa8b70185e39eea3b9838c1eb6cd12fcca4e2c9b0325902766efce533c"
     },
     {
       "platform": "mac-apple-silicon.dmg",
-      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.61/RavenVault-Desktop-0.9.61-mac-apple-silicon.dmg",
-      "bytes": 82106020,
-      "sha256": "fa32ae00df94e1ec1702137e74e4f654cd9c44f37d803af72a1b650083dd94e9"
+      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.62/RavenVault-Desktop-0.9.62-mac-apple-silicon.dmg",
+      "bytes": 82102428,
+      "sha256": "a76d067ad1a33445977b0e88974f9230cb06d673a0e7062a5d366c54541b54c8"
     },
     {
       "platform": "mac-intel.dmg",
-      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.61/RavenVault-Desktop-0.9.61-mac-intel.dmg",
-      "bytes": 86729083,
-      "sha256": "84ef1c1e1baabe9e40ad955e5e6984e0bad2b3e4c7934234d354faf5c23d6dc9"
+      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.62/RavenVault-Desktop-0.9.62-mac-intel.dmg",
+      "bytes": 86730760,
+      "sha256": "84008eed98c041b64ee57c4ab7600e11d49043826a34b29a7c2702f8e79b21fe"
     },
     {
       "platform": "linux.AppImage",
-      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.61/RavenVault-Desktop-0.9.61-linux.AppImage",
-      "bytes": 98286072,
-      "sha256": "7c13248d36059c731ad37c909dfe06ad9e87c1e820d5ac9e9170a63b5ded955a"
+      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.62/RavenVault-Desktop-0.9.62-linux.AppImage",
+      "bytes": 98281976,
+      "sha256": "1166cae08a98d6041d4311d980de137089a3a9df7c5c02b09d3d9d82b96a74a3"
     },
     {
       "platform": "linux-arm64.AppImage",
-      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.61/RavenVault-Desktop-0.9.61-linux-arm64.AppImage",
-      "bytes": 95767048,
-      "sha256": "c3bfa328315d7503d7e82c4e59b8d8ecebb4962e032f825ac6ea238c7c7a5638"
+      "url": "https://raw.githubusercontent.com/PLAYX1/playx-raven-releases/dist/v0.9.62/RavenVault-Desktop-0.9.62-linux-arm64.AppImage",
+      "bytes": 95775240,
+      "sha256": "37bfff904a209a115ced5c0639ba22efa78ffab17e60801561fc6b3184df03e3"
     }
   ],
   "signed_releases": {
     "darwin-aarch64": {
-      "statement": "{\"version\":\"0.9.61\",\"sha256\":\"6f9ba2c9fff329c45a5c90c22506975a889c62556ad34a73ebb3423b793608cd\",\"target\":\"darwin-aarch64\",\"expires\":1798518438,\"sequence\":2026101755}",
-      "signature": "untrusted comment: signature from tauri secret key\nRUQKgtvzHxpB1lxW/+gerTlmXdSqo7M/zr2GME9Q2KdX19lA7qidt02E25EsD5HYQBepFlGJqX4LLkyS5nZ9OWiwiWUCA1do/AI=\ntrusted comment: timestamp:1795926438\tfile:darwin-aarch64.json\nk5lawODzj2jlrIeP1fiCsP6QL2igRj+SWXEHxjNexh7tskNcVQBlddv19LHyKslTjKlmMzixekdTDga5kPYWDg==\n"
+      "statement": "{\"version\":\"0.9.62\",\"sha256\":\"09d26856ef69355404dc16286fde989e0529cd0223c6da64fcf67331fc985eeb\",\"target\":\"darwin-aarch64\",\"expires\":1798562519,\"sequence\":2026101756}",
+      "signature": "untrusted comment: signature from tauri secret key\nRUQKgtvzHxpB1iyHGFjbSQVHvKlWM2tMPSeNBjboUOvgniAvXqHaq60qw7TXbYj87WreyKohlyj8JxSuWOApCmEJQdIA7tGGeAU=\ntrusted comment: timestamp:1795970520\tfile:darwin-aarch64.json\n8PNPllxsGpXFN3txh8hLj/8M4etGAUvT6URK9y+sDKMvAPZfxwLttbZ0q+GjlGJC+lQtLBH+D4NFZeDa6wJuAw==\n"
     },
     "darwin-x86_64": {
-      "statement": "{\"version\":\"0.9.61\",\"sha256\":\"7e9b89b2fc909f5011ad291a65433fc95b066fbc8d634d1650a2fb92ab42c080\",\"target\":\"darwin-x86_64\",\"expires\":1798518438,\"sequence\":2026101755}",
-      "signature": "untrusted comment: signature from tauri secret key\nRUQKgtvzHxpB1h1ebJRXh0OS7Hkgv+YVsboYge3waZA4f4lQwLqqlh5skjJMXPcCXZDz6RPQAOlQLIh3FcLR1gN19p+7rN5B9Ak=\ntrusted comment: timestamp:1795926439\tfile:darwin-x86_64.json\nH1WPCU4iwW1w3lzxkvUQj+tjFwst+j33t7WifrzpVTVKNl+fNFSII/JGLqUonbXqbyH0lLaBeXmrfosT83xJAA==\n"
+      "statement": "{\"version\":\"0.9.62\",\"sha256\":\"c9658ef01e45b72e04e3d6baacb7d92b5fbb0f6b223f06a19242bddbd0550476\",\"target\":\"darwin-x86_64\",\"expires\":1798562519,\"sequence\":2026101756}",
+      "signature": "untrusted comment: signature from tauri secret key\nRUQKgtvzHxpB1m7nkfi5yEdtsKdQlPC0xXMaNhwQY6MJpP7TqEFhWpQOvviMuGgs7QILm6xbR5bvpCEozf09CSF0DXO5VBUhZQc=\ntrusted comment: timestamp:1795970521\tfile:darwin-x86_64.json\nq4WbhxEsYw2aypM/BLtJ2AwbDxTmz7LwSTTwxO3aFHV6Lq+PxOZV7UEGOt2yQqi1ZxFK68RiheN1tTHVqE/qBg==\n"
     },
     "windows-x86_64": {
-      "statement": "{\"version\":\"0.9.61\",\"sha256\":\"86625a31b9d176ebc0f06a83991bb9ff8bff99632443288f35dfba2541847504\",\"target\":\"windows-x86_64\",\"expires\":1798518438,\"sequence\":2026101755}",
-      "signature": "untrusted comment: signature from tauri secret key\nRUQKgtvzHxpB1prx3CTga48jkbpJiUjh/P1pkFk9Qk/IvSHGrnVsGomPiGI0q5XMHBNLkXBjjhZ7blCjnhWRmoZtAfa9NgfNYg8=\ntrusted comment: timestamp:1795926439\tfile:windows-x86_64.json\n/M3lwxofQ5BHuW4g06+in4yB78TPoWY2mH6kUoe7FOahBZOMox3yQyC6OdCasrPLrv+Er14sP7TiR0x8kD90BA==\n"
+      "statement": "{\"version\":\"0.9.62\",\"sha256\":\"661ad39dfb828bea4e5dedc91abc6488eb8c4c8bdbc01ea7485c975b8edee889\",\"target\":\"windows-x86_64\",\"expires\":1798562519,\"sequence\":2026101756}",
+      "signature": "untrusted comment: signature from tauri secret key\nRUQKgtvzHxpB1ghCT0itxpfKkTMjBuaF+xeBG8BrSUNmjSYDzJJoU7zE6Un0BEDtzkIRjPU+YDtHC71s1J7rPtuE2GCoism7+gE=\ntrusted comment: timestamp:1795970522\tfile:windows-x86_64.json\nVooisRToIi+C3hGBUtQOYc+H+2YJzz53n40FF/IU8yiT6fT0/WmFXUMbUbTYSEiGOL8+bxj2OB3npikMUl0fAA==\n"
     },
     "linux-x86_64": {
-      "statement": "{\"version\":\"0.9.61\",\"sha256\":\"7c13248d36059c731ad37c909dfe06ad9e87c1e820d5ac9e9170a63b5ded955a\",\"target\":\"linux-x86_64\",\"expires\":1798518438,\"sequence\":2026101755}",
-      "signature": "untrusted comment: signature from tauri secret key\nRUQKgtvzHxpB1uxs2d6EA8wswjbF2BpJWeke/Cejn+7ew1NyyELWJm8QI6MzclAF27iFJ0XdaYEqjTrJn1zGL4njLDbWtLMwuA8=\ntrusted comment: timestamp:1795926440\tfile:linux-x86_64.json\ni36jHSh3kMypX6DSsE7Btu6KsBrvV9fsvUYt86oVx1ZFAqHMML5Z3peQFHUUKdhHOqfiCrlVrCsKXaibPX4OBw==\n"
+      "statement": "{\"version\":\"0.9.62\",\"sha256\":\"1166cae08a98d6041d4311d980de137089a3a9df7c5c02b09d3d9d82b96a74a3\",\"target\":\"linux-x86_64\",\"expires\":1798562519,\"sequence\":2026101756}",
+      "signature": "untrusted comment: signature from tauri secret key\nRUQKgtvzHxpB1syDbgvS8qLQoPW1kLqUCu5qQf25Tvm/1M5VO6TwcwWZxUQtrh32EYx+5xRWoPOKSVmUTso+AB30b/2dcnMBpws=\ntrusted comment: timestamp:1795970523\tfile:linux-x86_64.json\nj4WtrWmKP17ihFGHZM+r4JaElqcUp2GDGXt2SliqOVDbkiOsskmkk/XFAqAmRGG3Ocj2ne6gPfe7N2nKzgQSDA==\n"
     },
     "linux-aarch64": {
-      "statement": "{\"version\":\"0.9.61\",\"sha256\":\"c3bfa328315d7503d7e82c4e59b8d8ecebb4962e032f825ac6ea238c7c7a5638\",\"target\":\"linux-aarch64\",\"expires\":1798518438,\"sequence\":2026101755}",
-      "signature": "untrusted comment: signature from tauri secret key\nRUQKgtvzHxpB1uBhpH7AFoxkhsSx5IxBS8ML2uvKt32sWTCAxWi8R6KlptaWjkcb0xy6qlrlIkVztC+yIfZ4kHtcph3ExbtUeg0=\ntrusted comment: timestamp:1795926440\tfile:linux-aarch64.json\nRWKlWa1x9XXVVje4+/TINY6O7YAgFoOXW5dBxNDDsqvEh04JeN9lOdYnfksxh4hb8N1HC0lcShCo2dn7AQGVDw==\n"
+      "statement": "{\"version\":\"0.9.62\",\"sha256\":\"37bfff904a209a115ced5c0639ba22efa78ffab17e60801561fc6b3184df03e3\",\"target\":\"linux-aarch64\",\"expires\":1798562519,\"sequence\":2026101756}",
+      "signature": "untrusted comment: signature from tauri secret key\nRUQKgtvzHxpB1hCrzVB9U/Y5Pm+xKP9BJhhfQ0GY9XEEwSSHBXDLRLkGywVwUbJFnSOdHND1mTihOqnkqljFbFszSMM0HnigGQE=\ntrusted comment: timestamp:1795970523\tfile:linux-aarch64.json\nFu9yYRoAxKwaxjm4cEu8hsmZhqq9D9Cx6fA+PV9zWKSfgS/TYhOujnh+P7+FvBNNvytE2/gXcFaDwioLrkB0BA==\n"
     }
   }
 }
