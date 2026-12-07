@@ -1,4 +1,4 @@
-# RavenVault Desktop 0.9.81
+# RavenVault Desktop 0.9.82
 
 공식 설치 안내: https://ravenvault.ex.erci.se/download/
 
